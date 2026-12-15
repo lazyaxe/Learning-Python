@@ -9,7 +9,7 @@ Slicing is a method in Python by which we can extract required data from a strin
 
 <name>[start of string:end of string:step of string]
 """
-credit_card_number="1212-3264-2184"
+credit_card_number = "1212-3264-2184"
 print(len(credit_card_number))#14 chars
 
 print(credit_card_number[0])
@@ -35,12 +35,12 @@ print(credit_card_number[::2])
 #11-2428
 
 #To print the last digits of credit card
-last_digits_of_card=credit_card_number[-4:]
+last_digits_of_card = credit_card_number[-4: ]
 #this will print from the last fourth element to the last element
 #2184
 print(f"XXXX-XXXX-{last_digits_of_card}")
 
 #To reverse the string:
-credit_card_number=credit_card_number[::-1]
+credit_card_number = credit_card_number[::-1]
 #This will traverse throught the array but in the reverse order
 print(credit_card_number)
