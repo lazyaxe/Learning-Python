@@ -2,8 +2,8 @@
 For Input data we use input() casts the entered data as a string known as 'str' data type .
 """
 
-name=input("What is your name: ")
-age=input("Age = ")
+name = input("What is your name: ")
+age = input("Age = ")
 
 # age will be returned as a string, we can't do arithmetic operations on a string
 print("Type of age variable:", type(age))

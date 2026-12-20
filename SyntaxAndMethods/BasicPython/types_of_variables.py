@@ -6,19 +6,19 @@
 ~> Semi colons can be used!(but not recommended)
 """
 #Stings in Python
-firstName = "Harsh"
+first_name = "Harsh"
 
 #f is the f-line|f-string and {variable_name} is the place holder for the variabel
-print(f"Hello {firstName}!")
+print(f"Hello {first_name}!")
 
 #print function can have single quotes '' or double quotes ""
-print(f'single quotes also work {firstName}!')
+print(f'single quotes also work {first_name}!')
 
 # Integers/Numeric data-types in Python:
 
 #int datatype
 age = 18;
-print(f"{firstName} is {age} years old!")
+print(f"{first_name} is {age} years old!")
 
 #float datatype: 
 float_value = 69.420
